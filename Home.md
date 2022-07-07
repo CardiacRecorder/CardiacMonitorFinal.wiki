@@ -5,3 +5,4 @@ Welcome to the CardiacMonitorFinal wiki!
 * [Project Problem Description](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/Project-Problem-Description)
 * [Final Product Video Demo](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/Final-Product-Video-Demo)
 * [Product Backlog](https://github.com/CardiacRecorder/CardiacMonitorFinal/projects/1)
+* [Works Distribution](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/Works-Distribution)
