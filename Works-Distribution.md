@@ -16,4 +16,4 @@
 * Intent Testing of Home Activity
 * Continuous Integration Testing using Github Under Linux OS
 * Creating JavaDoc
-*Creating App Description Video
+* Creating App Description Video
