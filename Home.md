@@ -6,3 +6,4 @@ Welcome to the CardiacMonitorFinal wiki!
 * [Final Product Video Demo](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/Final-Product-Video-Demo)
 * [Product Backlog](https://github.com/CardiacRecorder/CardiacMonitorFinal/projects/1)
 * [Works Distribution](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/Works-Distribution)
+* [User Interface Mockup](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/User-Interface-Mockup)
