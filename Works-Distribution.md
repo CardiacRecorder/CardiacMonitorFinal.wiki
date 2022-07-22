@@ -6,7 +6,8 @@
 * Intent Testing of SplashScreen
 * Intent Testing of Home Activity
 * Worked on the home page of github wiki
-* Creating Unit,Intent Testing and Continuous Integration Testing Video
+* Creating App Description Video
+
 
 # Sadman
 * Contribution in UI design
@@ -16,4 +17,4 @@
 * Intent testing of Record Activity
 * Continuous Integration Testing using Github Under Linux OS
 * Creating JavaDoc
-* Creating App Description Video
+* Creating Unit,Intent Testing and Continuous Integration Testing Video
