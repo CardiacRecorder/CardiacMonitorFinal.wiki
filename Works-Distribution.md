@@ -16,5 +16,5 @@
 * Unit Testing of Record Activity
 * Intent testing of Record Activity
 * Continuous Integration Testing using Github Under Linux OS
-* Creating JavaDoc
+* Creating JavaDoc and hosting it using github.io
 * Creating Unit,Intent Testing and Continuous Integration Testing Video
