@@ -30,6 +30,7 @@ Roll:1807020
 </div>
 
 * <a href="https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/Object-Oriented-Design">UML Diagram</a>
+* <a href="https://www.figma.com/file/k75lEfHCGEwZ6T2Qk39a7K/Cardiac-Monitor">UI Final Design</a>
 * [Product Backlog](https://github.com/CardiacRecorder/CardiacMonitorFinal/projects/1)
 * [Works Distribution](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/Works-Distribution)
 * [User Interface Mockup](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/User-Interface-Mockup)
