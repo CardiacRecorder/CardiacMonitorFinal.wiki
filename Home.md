@@ -28,7 +28,7 @@ Roll:1807020
 </tr>
 <tr>
 <td>
-<a href="https://github.com/Rupok1">Git Link:</a>
+[Git Link:](https://github.com/Rupok1)
 </td>
 </tr>
 </table>
