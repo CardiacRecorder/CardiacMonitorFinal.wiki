@@ -37,3 +37,5 @@ Roll:1807020
 
 * <a href="https://youtu.be/eMBGU4NHq8U">UI Testing Video</a>
 * <a href="https://cardiacrecorder.github.io/CardiacMonitorFinal/">JavaDoc</a>
+
+# Video (UI,Intent,Continuous Integration Testing)
