@@ -1,7 +1,7 @@
 Welcome to the CardiacMonitorFinal wiki!
 # Team Members
 <div>
-<table>
+<table border-style='none'>
 <tr>
 <td>
 <img src = "https://user-images.githubusercontent.com/107655760/177852939-df38320f-27bc-4df7-a03d-9266ea884014.jpg"/>
@@ -11,7 +11,7 @@ Welcome to the CardiacMonitorFinal wiki!
 </td>
 </tr>
 <tr>
-<td>
+<td style="text-align:center;">
 Md.Humayan Kabir Rupok
 </td>
 <td>
