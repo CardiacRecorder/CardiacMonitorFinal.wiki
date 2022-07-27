@@ -28,6 +28,6 @@
   src="https://user-images.githubusercontent.com/107655760/180608044-dea3cb4a-f526-4a99-8094-1ca6b89142be.png"
   alt="Alt text"
   title="Optional title"
-  style="position:flex display: inline-block; margin: 0 auto; height:500px; width:250px">
+  style="position:flex display: inline-block; margin: 0 auto; height:500; width:250">
   
   
