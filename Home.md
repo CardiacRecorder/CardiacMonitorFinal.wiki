@@ -36,3 +36,4 @@ Roll:1807020
 * [User Interface Mockup](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/User-Interface-Mockup)
 * <a href="https://cardiacrecorder.github.io/CardiacMonitorFinal/">JavaDoc</a>
 * <a href="https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/Object-Oriented-Design">UML Diagram</a>
+* <a href="https://youtu.be/eMBGU4NHq8U">UI Testing Video</a>
