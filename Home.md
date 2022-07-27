@@ -30,12 +30,12 @@ Roll:1807020
 </div>
 
 * <a href="https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/Object-Oriented-Design">UML Diagram</a>
-* <a href="https://www.youtube.com/watch?v=HsMLxRiHgz8" rel="nofollow">Final Product Video Demo</a>
 * [Product Backlog](https://github.com/CardiacRecorder/CardiacMonitorFinal/projects/1)
 * [Works Distribution](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/Works-Distribution)
 * [User Interface Mockup](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/User-Interface-Mockup)
 
-* <a href="https://youtu.be/eMBGU4NHq8U">UI Testing Video</a>
 * <a href="https://cardiacrecorder.github.io/CardiacMonitorFinal/">JavaDoc</a>
-
-# Video (UI,Intent,Continuous Integration Testing)
+# Final Project Video
+* <a href="https://www.youtube.com/watch?v=HsMLxRiHgz8" rel="nofollow">Final Product Video Demo</a>
+# Testing Video (UI,Intent,Continuous Integration Testing)
+* <a href="https://youtu.be/eMBGU4NHq8U">UI Testing Video</a>
