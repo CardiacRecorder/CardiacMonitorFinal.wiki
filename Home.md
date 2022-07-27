@@ -35,3 +35,4 @@ Roll:1807020
 * [Works Distribution](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/Works-Distribution)
 * [User Interface Mockup](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/User-Interface-Mockup)
 * <a href="https://cardiacrecorder.github.io/CardiacMonitorFinal/">JavaDoc</a>
+* <a href="https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/Object-Oriented-Design">UML Diagram</a>
