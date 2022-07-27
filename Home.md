@@ -34,3 +34,4 @@ Roll:1807020
 * [Product Backlog](https://github.com/CardiacRecorder/CardiacMonitorFinal/projects/1)
 * [Works Distribution](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/Works-Distribution)
 * [User Interface Mockup](https://github.com/CardiacRecorder/CardiacMonitorFinal/wiki/User-Interface-Mockup)
+* <a href="https://cardiacrecorder.github.io">JavaDoc</a>
