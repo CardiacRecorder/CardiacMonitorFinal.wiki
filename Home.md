@@ -39,3 +39,4 @@ Roll:1807020
 * <a href="https://www.youtube.com/watch?v=HsMLxRiHgz8" rel="nofollow">Final Product Video Demo</a>
 # Testing Video (UI,Intent,Continuous Integration Testing)
 * <a href="https://youtu.be/eMBGU4NHq8U">UI Testing Video</a>
+* <a href="https://youtu.be/3VZPhJBXZ9E">Unit and Continuous Integration Testing Video</a>
