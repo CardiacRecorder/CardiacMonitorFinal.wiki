@@ -4,11 +4,11 @@ Welcome to the CardiacMonitorFinal wiki!
 <table>
 <tr>
 <td>
-<img src = "https://user-images.githubusercontent.com/107655760/177852939-df38320f-27bc-4df7-a03d-9266ea884014.jpg"/>
+<img src = "https://user-images.githubusercontent.com/107655760/177852939-df38320f-27bc-4df7-a03d-9266ea884014.jpg" width="400"/>
 </td>
 <td>
-![176185214-04a4056e-e599-4ea5-a7a7-20d81577e336](https://user-images.githubusercontent.com/107655760/177852923-764c52bc-9389-4129-b0c5-53b03224574a.jpg)
-</th>
+<img src = "https://user-images.githubusercontent.com/107655760/177852923-764c52bc-9389-4129-b0c5-53b03224574a.jpg"/>
+</td>
 </tr>
 </table>
 </div>
