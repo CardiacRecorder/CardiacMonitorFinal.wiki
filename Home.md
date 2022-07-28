@@ -28,10 +28,10 @@ Roll:1807020
 </tr>
 <tr>
 <td>
-[Git Link:]<a href="https://github.com/Rupok1">https://github.com/Rupok1</a>
+[GitHub Link:]<a href="https://github.com/Rupok1">https://github.com/Rupok1</a>
 </td>
 <td>
-[Git Link:]<a href="https://github.com/sadman15019">https://github.com/sadman15019</a>
+[GitHub Link:]<a href="https://github.com/sadman15019">https://github.com/sadman15019</a>
 
 </td>
 </tr>
